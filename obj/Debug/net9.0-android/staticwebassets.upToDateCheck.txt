@@ -1,0 +1,11 @@
+wwwroot\css\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\index.html
+wwwroot\images\iic.jpg
+wwwroot\images\student.jpg
+wwwroot\images\monkey.jpg
+C:\Users\Acer\Desktop\Application Development\MauiApp1\wwwroot\css\app.css
+C:\Users\Acer\Desktop\Application Development\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css
+C:\Users\Acer\Desktop\Application Development\MauiApp1\wwwroot\css\bootstrap\bootstrap.min.css.map
+C:\Users\Acer\Desktop\Application Development\MauiApp1\wwwroot\index.html
